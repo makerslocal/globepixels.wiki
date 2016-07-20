@@ -5,6 +5,8 @@
 * Convert to FastLED FPS meter
 
 ## Pattern Ideas
+* multicolor fire
+  * https://gist.github.com/kriegsman/9390779c3604e2db9dab/revisions
 * Ball bounce
   * Simulate a bouncing ball
 * Snake
