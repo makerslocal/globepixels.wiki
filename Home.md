@@ -7,5 +7,7 @@
 ## Pattern Ideas
 * Ball bounce
   * Simulate a bouncing ball
-* FIYAH
-  * http://pastebin.com/xYEpxqgq
+* Snake
+  * Globe lights; rainbow snake eats it; other random globe lights, etc.
+* Sound waves
+  * Random spot on strip is a droplet/firework/etc.
